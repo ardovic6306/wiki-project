@@ -1,0 +1,11 @@
+Personages: 
+- Iron Man  
+- Captain America  
+- Spider-Man  
+- Thor  
+- Hulk  
+- Black Widow  
+- Doctor Strange  
+- Black Panther  
+- Scarlet Witch  
+- Thanos  
